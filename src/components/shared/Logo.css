@@ -1,0 +1,67 @@
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.brand-logo-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.brand-logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.brand-voy {
+  color: var(--primary);
+}
+
+.brand-ease {
+  color: var(--secondary);
+}
+
+.brand-tagline {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
+
+.footer .brand-logo-img {
+  width: 40px;
+  height: 40px;
+}
+
+.footer .brand-tagline {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer .brand-voy,
+.footer .brand-ease {
+  color: var(--white);
+}
+
+.footer .brand-voy {
+  color: #ffb4a2;
+}
+
+.footer .brand-ease {
+  color: #a8cce8;
+}
+
+@media (max-width: 480px) {
+  .brand-tagline {
+    display: none;
+  }
+}

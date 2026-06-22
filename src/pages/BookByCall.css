@@ -1,0 +1,84 @@
+.call-page {
+  padding-top: 72px;
+}
+
+.call-card {
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  text-align: center;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+.call-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.call-card h2 {
+  font-size: 1.5rem;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+}
+
+.call-card > p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.phone-cta {
+  display: block;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  transition: color var(--transition);
+}
+
+.phone-cta:hover {
+  color: var(--primary-dark);
+}
+
+.call-hours {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.call-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.call-benefits {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.benefit-card {
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.benefit-card span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.benefit-card h3 {
+  font-size: 1rem;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+.benefit-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}

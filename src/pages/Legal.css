@@ -1,0 +1,23 @@
+.legal-page {
+  padding-top: 72px;
+}
+
+.legal-content {
+  max-width: 760px;
+}
+
+.legal-section {
+  margin-bottom: 2rem;
+}
+
+.legal-section h2 {
+  font-size: 1.15rem;
+  color: var(--secondary);
+  margin-bottom: 0.75rem;
+}
+
+.legal-section p {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}

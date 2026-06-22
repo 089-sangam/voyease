@@ -1,0 +1,68 @@
+.explore-page {
+  padding-top: 72px;
+}
+
+.explore-selector {
+  max-width: 400px;
+  margin: 0 auto 2.5rem;
+}
+
+.explore-selector label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+.explore-selector select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  background: var(--white);
+}
+
+.shops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.shop-card {
+  padding: 1.5rem;
+}
+
+.shop-type {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.shop-type.shop {
+  background: rgba(40, 90, 132, 0.1);
+  color: var(--secondary);
+}
+
+.shop-type.eat {
+  background: rgba(239, 111, 83, 0.12);
+  color: var(--primary);
+}
+
+.shop-card h3 {
+  font-size: 1.05rem;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+.shop-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}

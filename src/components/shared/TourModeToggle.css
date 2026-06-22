@@ -1,0 +1,73 @@
+.tour-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 0.35rem 0.75rem 0.35rem 0.35rem;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.tour-toggle.virtual {
+  background: linear-gradient(135deg, #0a1628 0%, #1a2a4a 100%);
+  border-color: #3d5a80;
+}
+
+.toggle-track {
+  width: 36px;
+  height: 20px;
+  background: var(--border);
+  border-radius: 10px;
+  position: relative;
+  transition: background var(--transition);
+}
+
+.tour-toggle.virtual .toggle-track {
+  background: #3d5a80;
+}
+
+.toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: var(--white);
+  border-radius: 50%;
+  transition: transform var(--transition);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.tour-toggle.virtual .toggle-thumb {
+  transform: translateX(16px);
+  background: #64ffda;
+  box-shadow: 0 0 8px rgba(100, 255, 218, 0.6);
+}
+
+.toggle-labels {
+  display: flex;
+  gap: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.toggle-labels span {
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.toggle-labels span.active {
+  color: var(--secondary);
+}
+
+.tour-toggle.virtual .toggle-labels span {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.tour-toggle.virtual .toggle-labels span.active {
+  color: #64ffda;
+}

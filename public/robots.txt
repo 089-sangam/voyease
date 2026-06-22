@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voyease.com/sitemap.xml
+
+# Google Search Console: verify ownership at https://search.google.com/search-console
+# Add your domain and submit sitemap.xml after deployment
